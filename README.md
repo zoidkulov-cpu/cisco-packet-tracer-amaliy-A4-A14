@@ -1,4 +1,4 @@
-# Cisco Packet Tracer Amaliy Ishlar (A4–A14)
+# Cisco Packet Tracer Amaliy Ishlar (A4–A15)
 
 **Talaba:** Zaidkulov Otabek  
 **Guruh:** AKT0125  
@@ -20,3 +20,4 @@
 | **A12** | VLAN Trunk (802.1Q), Router-on-a-stick va DHCP | `A12_ZAIDKULOV_OTABEK_AKT0125_VLAN_Trunk.pkt` |
 | **A13** | Dinamik marshrutlash: RIPv2 | `A13_ZAIDKULOV_OTABEK_AKT0125_RIP.pkt` |
 | **A14** | Dinamik marshrutlash: EIGRP | `A14_ZAIDKULOV_OTABEK_AKT0125_EIGRP.pkt` |
+| **A15** | NAT: statik va dinamik NAT (pool OFIS) | `A15_ZAIDKULOV_OTABEK_AKT0125_NAT.pkt` |
